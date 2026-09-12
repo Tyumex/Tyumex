@@ -1,4 +1,4 @@
-# Tyumex — trading tools for a focused workspace
+# Tyumex Terminal — Footprint Charts, Replay & MetaTrader Trading
 
 Building **[Tyumex Terminal](https://github.com/Tyumex/tyumex-trading-terminal)**, a Windows terminal for footprint / order-flow analysis, multi-chart workspaces, historical replay and trading through MetaTrader 4/5.
 
